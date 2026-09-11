@@ -33,4 +33,5 @@ async def main():
         await bot.start(os.getenv("DISCORD_TOKEN"))
 
 import asyncio
-asyncio.run(main())
+asyncio.run(main()) # main discord funciton that connects with lavalink 
+
